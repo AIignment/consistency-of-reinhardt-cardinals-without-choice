@@ -25,7 +25,8 @@ Determine whether ZFR is consistent, where ZFR is the first-order theory ZF(j) p
 
 ## Steps
 
-- [[programs/consistency-of-reinhardt-cardinals-without-choice/pm-135-formalize|Formalize Consistency of Reinhardt Cardinals without Choice in Lean 4]] `open` · w20
+- [[programs/consistency-of-reinhardt-cardinals-without-choice/pm-135-formalize|Formalize Consistency of Reinhardt Cardinals without Choice in Lean 4]] `blocked` · w20
+- [[programs/consistency-of-reinhardt-cardinals-without-choice/dec_0b23da73e5bb|Decompose: Formalize Consistency of Reinhardt Cardinals without Choice in Lean 4]] `open` · w90
 - [[programs/consistency-of-reinhardt-cardinals-without-choice/pm-135-frontier|Map barriers, subcases & attack frontier for Consistency of Reinhardt Cardinals without Choice]] `open` · w30
 
 <!-- agihome:end -->

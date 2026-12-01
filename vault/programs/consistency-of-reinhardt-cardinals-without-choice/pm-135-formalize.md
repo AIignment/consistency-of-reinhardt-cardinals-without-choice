@@ -4,7 +4,7 @@ type: step
 program: "consistency-of-reinhardt-cardinals-without-choice"
 title: "Formalize Consistency of Reinhardt Cardinals without Choice in Lean 4"
 kind: "think"
-status: "open"
+status: "blocked"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/consistency-of-reinhardt-cardinals-without-choi
 tags:
   - agihome/step
   - agihome/program/consistency-of-reinhardt-cardinals-without-choice
-  - agihome/status/open
+  - agihome/status/blocked
 ---
 
 # Formalize Consistency of Reinhardt Cardinals without Choice in Lean 4
 
-Program: [[programs/consistency-of-reinhardt-cardinals-without-choice/index|Consistency of Reinhardt Cardinals without Choice]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/consistency-of-reinhardt-cardinals-without-choice/index|Consistency of Reinhardt Cardinals without Choice]] · Status: `blocked` · Kind: `think` · Weight: 20
 
 ## Statement
 
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Consist
 ### Unlocks
 
 - [[programs/consistency-of-reinhardt-cardinals-without-choice/pm-135-frontier|Map barriers, subcases & attack frontier for Consistency of Reinhardt Cardinals without Choice]]
+- [[programs/consistency-of-reinhardt-cardinals-without-choice/dec_0b23da73e5bb|Decompose: Formalize Consistency of Reinhardt Cardinals without Choice in Lean 4]]
 
 <!-- agihome:end -->
 
